@@ -4,6 +4,20 @@ gradle
 
 ./gradlew Dependencies
 
+# 工具
+
+[Java 静态分析工具：深入探索与高效运用](https://javaguidepro.com/blog/java-static-analysis-tools/)
+常见的 Java 静态分析工具
+* Checkstyle
+* PMD
+* FindBugs
+
+Fortify 是一款强大的静态分析工具，能够检测多种安全漏洞，如 SQL 注入、XSS 等
+
+TLA+（Temporal Logic of Actions）
+
+[Learn TLA+](https://learntla.com/)
+
 # Configuration
 
 [Commons Configuration](https://commons.apache.org/proper/commons-configuration/userguide/user_guide.html)

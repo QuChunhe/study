@@ -81,6 +81,7 @@ Instruction models  reasoning models
 
  Chain of Thought (CoT)
 
+[OpenSpec 教程](https://aiyinluya.github.io/openspec-tutorial/02-installation.html)
 
 [](https://github.com/Dante-dan/pi-agent-book#1)
 
@@ -172,3 +173,5 @@ OpenSpec
 形式化验证
 * TLA+：对状态机进行建模。检查其规则是否成立。
 * Lean：编写关于代码的证明。检查每一个逻辑步骤。
+
+

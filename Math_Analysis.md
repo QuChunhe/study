@@ -358,3 +358,7 @@ https://people.math.sc.edu/schep/radon.pdf
 
 
 Lebesgue decomposition
+
+“好集合法”（Good Sets Principle）或“生成元法”（Generator Method）
+
+
