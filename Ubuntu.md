@@ -69,3 +69,17 @@ powercfg /hibernate on
 powercfg /h /type full
 powercfg -h off
 ```
+
+
+```
+#克隆一下
+git clone https://mirrors.aliyun.com/homebrew/install.git brew-install
+cd brew-install
+
+
+
+export HOMEBREW_BREW_GIT_REMOTE="https://mirrors.ustc.edu.cn/brew.git"
+export HOMEBREW_CORE_GIT_REMOTE="https://mirrors.ustc.edu.cn/homebrew-core.git"
+export HOMEBREW_API_DOMAIN="https://mirrors.ustc.edu.cn/homebrew-bottles/api"
+export HOMEBREW_BOTTLE_DOMAIN="https://mirrors.ustc.edu.cn/homebrew-bottles"
+```
