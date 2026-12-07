@@ -23,6 +23,11 @@ Rice, John A. (2007), Mathematical Statistics and Data Analysis
 * 由果寻因
 
 
+完备统计量（Complete Statistic）和充分统计量（Sufficient Statistic）
+
+
+Lehmann-Scheffé 定理（核心定理）：如果一个统计量是“完备充分统计量”，那么它的任何无偏函数，直接就是唯一的 UMVUE！
+
 Bayesian Statistics for Beginners A Step-by-Step Approach
 
 Bayesian Statistics The Basics
