@@ -118,6 +118,11 @@ https://github.com/deepseek-ai/deepseek-harness
 ```
 
 
+https://openspec.dev/docs/installation
+
+
+Spec Coding（规范驱动开发，Spec-Driven Development，简称 SDD）
+
 [Spec 开发模式：完整技术指南](https://niziming.github.io/2026/03/24/Spec%E6%A8%A1%E5%BC%8F%E5%BC%80%E5%8F%91/)
 
 Spec 开发模式（Specification-Driven Development） 是一种以"规格说明文档"（Spec）为核心驱动力的软件开发方法论。

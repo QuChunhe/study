@@ -1,6 +1,7 @@
 
 ![数理统计的理论框架](http://latex.codecogs.com/gif.latex?\\sigma=\sqrt{\frac{1}{n}{\sum_{k=1}^n(x_i-\bar{x})^2}})
 
+[What are the most important statistical ideas of the past 50 years?](https://arxiv.org/pdf/2012.00174)
 
 [统计学-新竹清华大学-郑少为](https://www.bilibili.com/video/BV1Zb41157jp)
 

@@ -1,7 +1,7 @@
 
 ```shell
-  powercfg -a
- powercfg /hibernate on
+powercfg -a
+powercfg /hibernate on
 ```
 
 ```shell

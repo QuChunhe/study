@@ -10,7 +10,7 @@ gradle
 常见的 Java 静态分析工具
 * Checkstyle
 * PMD
-* FindBugs
+* FindBugs SpotBugs
 
 Fortify 是一款强大的静态分析工具，能够检测多种安全漏洞，如 SQL 注入、XSS 等
 
