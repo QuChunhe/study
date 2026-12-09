@@ -81,7 +81,7 @@ Instruction models  reasoning models
 
  Chain of Thought (CoT)
 
-[OpenSpec 教程](https://aiyinluya.github.io/openspec-tutorial/02-installation.html)
+
 
 [](https://github.com/Dante-dan/pi-agent-book#1)
 
@@ -118,7 +118,13 @@ https://github.com/deepseek-ai/deepseek-harness
 ```
 
 
+## openspec
+
+>"openspec instructions" 返回了，现在请开始按照 tasks.md 依次执行所有未完成的任务。
+
 https://openspec.dev/docs/installation
+
+[OpenSpec 教程](https://aiyinluya.github.io/openspec-tutorial/02-installation.html)
 
 
 Spec Coding（规范驱动开发，Spec-Driven Development，简称 SDD）
