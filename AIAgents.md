@@ -186,3 +186,30 @@ OpenSpec
 * Lean：编写关于代码的证明。检查每一个逻辑步骤。
 
 
+>proposal → specs → design → tasks
+
+* proposal.md：说明为什么要加评论功能（背景、价值）。
+* specs/：描述评论功能的具体需求（如：用户能发表评论、能删除自己的评论、评论需审核）。
+* design.md：技术方案（如：数据库表结构、API 接口设计）。
+* tasks.md：具体的开发任务清单。
+
+```
+openspec init
+openspec config profile
+openspec update
+
+
+openspec new change "integrate-pdf-lines-data"
+```
+
+
+1. 创建变更
+```
+openspec new change "integrate-pdf-lines-data"
+```
+
+2. 聊天工具
+>/opsx:propose integrate-pdf-lines-data
+
+
+> "openspec instructions" 返回了，现在请开始按照 tasks.md 依次执行所有未完成的任务。
