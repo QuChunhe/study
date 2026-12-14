@@ -76,10 +76,14 @@ powercfg -h off
 git clone https://mirrors.aliyun.com/homebrew/install.git brew-install
 cd brew-install
 
+sudo apt autoremove npm nodejs
+sudo apt clean
+```
 
-
+首先在命令行运行如下几条命令设置环境变量：
+```
 export HOMEBREW_BREW_GIT_REMOTE="https://mirrors.ustc.edu.cn/brew.git"
 export HOMEBREW_CORE_GIT_REMOTE="https://mirrors.ustc.edu.cn/homebrew-core.git"
-export HOMEBREW_API_DOMAIN="https://mirrors.ustc.edu.cn/homebrew-bottles/api"
 export HOMEBREW_BOTTLE_DOMAIN="https://mirrors.ustc.edu.cn/homebrew-bottles"
 ```
+

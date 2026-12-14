@@ -213,3 +213,23 @@ openspec new change "integrate-pdf-lines-data"
 
 
 > "openspec instructions" 返回了，现在请开始按照 tasks.md 依次执行所有未完成的任务。
+
+
+## Building the Agentic Software Factory Scaling reliable AI coding practices from individual developers to teams
+
+* 终极命题——从现代软件工程走向智能体工程
+* 氛围编程（Vibe coding）与智能体工程（Agentic engineering）——为何区分二者至关重要
+* “70% 难题”——AI 的止步之处，正是工程的起步之时
+* 知识范式转移——为何“判断力”成为了稀缺资源
+* 10 倍的价值，而非 10 倍的产出——真正的收益究竟源自何处
+
+
+软件工程的基础
+* optimizing for learning 
+* managing complexity.
+
+核心设计原则
+* Modularity
+* High cohesion
+* Low coupling
+* Clear abstractions
