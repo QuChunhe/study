@@ -208,7 +208,7 @@ openspec new change "integrate-pdf-lines-data"
 openspec new change "integrate-pdf-lines-data"
 ```
 
-2. 聊天工具
+2.聊天工具
 >/opsx:propose integrate-pdf-lines-data
 
 
