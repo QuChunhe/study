@@ -11,7 +11,7 @@ https://leanprover.github.io/theorem_proving_in_lean4/
 
 《As Little Design as Possible》，是迪特·拉姆斯讲述自己的设计之道。他是德国的设计大师，乔布斯也颇受其影响。他最重要的一个观点，是很反常识的：好的设计是尽可能少的设计。
 
-
+####
 哥伦比亚大学的课程： 大语言模型中的算法
 地址：edoliberty.com/algorithms-in-large-language-models/
 
@@ -19,6 +19,27 @@ https://leanprover.github.io/theorem_proving_in_lean4/
 
 LLM是由一系列阶段组成的流水线构建而成：数据收集与过滤、分词、检索、Transformer架构本身（尤其是注意力机制）、通过随机优化进行训练、压缩（量化、稀疏性）以及在内存/延迟预算下进行推理。每个阶段都隐藏着一个或多个算法问题。本课程的重点在于 为何，而非 是什么：不是罗列当前使用的技术，而是解释优质技术之所以呈现出现有形态的根本原因。 
 
+
+
+####
+通过 TinyTorch 和配套实验动手学习。
+
+无论你是机器学习初学者，还是想进阶 AI 工程开发的程序员，都可以看看。
+
+项目链接：https://github.com/harvard-edge/cs249r_book
+
+
+####
+
+1、《Loop Engineering for AI Agents: Design Reliable Agentic AI Systems Beyond the Prompt》《AI 智能体循环工程：超越提示词，设计可靠智能体 AI 系统》
+
+设计可靠的智能体 AI 循环，使其能够自主执行，同时行为受限、可观测、可独立核验、权责可追溯。
+
+2、《MCP Engineering Handbook》《MCP 工程手册》
+
+本书讲解现代模型上下文协议（MCP）如何在无状态协议下运行，并教你将其稳妥落地到真实 AI 系统，覆盖集成设计到生产运维全流程。
+
+3、《Building the Agentic Software Factory: Scaling reliable AI coding practices from individual developers to teams》《构建智能体软件工厂：将可靠 AI 编码实践从个人开发者规模化到团队》
 
 # 人工智能与机器学习
 
