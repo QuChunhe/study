@@ -907,6 +907,30 @@ Prior + data --model--> posterior
 * 样本信息， 样本分布 $\boldsymbol x=(x_1,\cdots, x_n)$, $f(\boldsymbol x|\theta)=\prod_{i=1}^{n}f(x_i|\boldsymbol \theta)$
 * 先验信息， 先验分布， $\pi(\boldsymbol \theta)$
 
+
+
+# 高维概率 
+
+北京大学-张志华
+
+
+刻画两个重要问题（Characterizing two important problems/questions）
+* Curse of Dimensionality（维度灾难）
+* Surprises in High-Space（高维空间中的惊奇/反直觉现象
+
+参考书
+* Roman Vershynin - High-Dimensional Probability: An Introduction with Applications in Data Science（高维概率：数据科学应用导论）。高维概率/集中不等式方面的经典现代教材。
+* Martin J. Wainwright - High-Dimensional Statistics: A Non-Asymptotic Viewpoint（高维统计：非渐近视角）。关于高维统计的严谨研究生教材。
+* Noga Alon & Joel Spencer - The Probabilistic Method（概率方法）。TCS/组合数学的基础教材。
+* Michael Mitzenmacher & Eli Upfal - Probability and Computing: Randomization and Probabilistic Techniques in Algorithms and Data Analysis（概率与计算：算法与数据分析中的随机化和概率技术）。标准TCS概率教材。
+
+时间复杂度
+* 大 O 记号（上界）
+* 大 Omega 记号（下界）
+* 大 Theta 记号（紧确界
+* 小 o 记号（严格低阶）
+* 渐近等价
+
 # Statistical Inference
 
 [Statistical inference for data science](https://leanpub.com/LittleInferenceBook/read)
