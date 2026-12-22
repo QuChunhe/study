@@ -895,6 +895,9 @@ Peter D. Hoff，A First Course in Bayesian Statistical Methods，Springer， 200
 Bradley Efron and Trevor Hastie, Computer Age Statistical Inference: Algorithms, Evidence, and Data Science, Cambridge University Press, 2016
 
 
+损失函数（Loss Function）和风险函数（Risk Function）
+损失函数衡量“单个样本上预测错得有多离谱”；风险函数是损失函数在数据分布（或数据集）上的期望/平均，用来衡量“整个模型/决策规则的平均好坏”。
+
 [Bayesian Inference](http://www.stat.cmu.edu/~larry/=sml/Bayes.pdf)
 
 * 贝叶斯学派：系统的参数会发生变化，但是给定的数据不变
@@ -929,7 +932,12 @@ Prior + data --model--> posterior
 * 大 Omega 记号（下界）
 * 大 Theta 记号（紧确界
 * 小 o 记号（严格低阶）
-* 渐近等价
+* 渐近等价 ~
+
+凸组合是“构造方式”，凸集是“对凸组合封闭的集合”，凸包是“包含给定集合的最小凸集”，也等于该集合所有凸组合的全体。
+
+ Carathéodory 定理
+
 
 # Statistical Inference
 
