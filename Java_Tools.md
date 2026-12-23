@@ -18,6 +18,21 @@ TLA+（Temporal Logic of Actions）
 
 [Learn TLA+](https://learntla.com/)
 
+https://github.com/unclebob/ub-mode
+
+工具检查接入门禁后的流程。门禁脚本需另行配置；仅安装技能不会自动形成阻断。来看看这三款看门工具是怎么在实战中戳穿漏洞的。
+* Crapper 拦截高风险函数 这个工具把函数的圈复杂度与测试覆盖率揉在一起算 CRAP 风险值。计算公式很直接。CRAP = CC^2 * (1 - coverage)^3 + CC分支特别多却没写几个测试的函数，这个值会迅速飙高。如果执行 crapper --threshold 10，只要有函数的 CRAP 超过 10，命令直接返回退出码 2。Mutator 变异测试戳穿假覆盖率 很多测试虽然把每行代码都跑了一遍，断言却写得极松。
+* Mutator 专门对付这种应付了事的测试。它会在源码里故意挑起小破坏，比如把大于号改成大于等于号，把等于改成不等于。有人拿一个 17 行的运费计算函数做实验，测试覆盖率达到了 100%，因为断言只写了返回值不为空，Mutator 注入的 7 个变异体有 4 个大摇大摆活了下来。Mutator 发现有变异体存活，立刻返回退出码 3。直到开发者把边界数值的精准断言补齐，存活变异体归零，门禁才会放行。
+* Dryer 代码结构指纹查重 Agent 写代码时经常把一段逻辑换个变量名复制一遍。Dryer 会抽掉局部变量名和具体字面量，只比对剩余的抽象语法树指纹。如果相似度达到阈值，它就会在报告里标出重复项
+
+```
+git clone https://github.com/unclebob/crapper
+
+git clone https://github.com/unclebob/dryer
+
+git clone https://github.com/unclebob/mutator
+```
+
 # Configuration
 
 [Commons Configuration](https://commons.apache.org/proper/commons-configuration/userguide/user_guide.html)
